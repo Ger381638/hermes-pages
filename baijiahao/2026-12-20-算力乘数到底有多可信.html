@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>算力乘数到底有多可信？学界怎么量算法进步</title>
+<meta name="description" content="12 月 18 日，Anthropic 在关于封锁预训练研究的说明里，给出两个关于“算法进步有多快”的判断：一个中等规模的算力乘数，可能把训练芯片数量减半；三个叠加，算力需求降到 1/8。另一句：过去人类研究者要花一年多">
+<link rel="canonical" href="https://ger381638.github.io/hermes-pages/baijiahao/2026-12-20-%E7%AE%97%E5%8A%9B%E4%B9%98%E6%95%B0%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E5%8F%AF%E4%BF%A1.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="算力乘数到底有多可信？学界怎么量算法进步">
+<meta property="og:description" content="12 月 18 日，Anthropic 在关于封锁预训练研究的说明里，给出两个关于“算法进步有多快”的判断：一个中等规模的算力乘数，可能把训练芯片数量减半；三个叠加，算力需求降到 1/8。另一句：过去人类研究者要花一年多">
+<meta property="og:url" content="https://ger381638.github.io/hermes-pages/baijiahao/2026-12-20-%E7%AE%97%E5%8A%9B%E4%B9%98%E6%95%B0%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E5%8F%AF%E4%BF%A1.html">
+<meta property="article:published_time" content="2026-12-20">
+<style>
+:root{--fg:#1a1a1a;--muted:#6b6b6b;--line:#e6e6e6;--bg:#fff;--accent:#1a5cff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font:17px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:56px 22px 96px}
+h1{font-size:1.6em;line-height:1.4;margin:0 0 .3em;letter-spacing:-.01em}
+h2{font-size:1.22em;margin:2.2em 0 .7em;padding-bottom:.3em;border-bottom:1px solid var(--line)}
+h3{font-size:1.05em;margin:1.8em 0 .6em}
+p{margin:0 0 1.15em}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+blockquote{margin:1.4em 0;padding:.2em 0 .2em 1em;border-left:3px solid var(--line);color:var(--muted)}
+code{background:#f5f5f5;padding:.15em .35em;border-radius:3px;font-size:.9em}
+pre{background:#f7f7f7;padding:14px;border-radius:6px;overflow-x:auto}
+pre code{background:none;padding:0}
+ul,ol{padding-left:1.3em;margin:0 0 1.2em}
+li{margin:.35em 0}
+table{width:100%;border-collapse:collapse;margin:1.4em 0;font-size:.94em}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#fafafa;font-weight:600}
+hr{border:0;border-top:1px solid var(--line);margin:2.4em 0}
+.meta{color:var(--muted);font-size:.86em;margin:0 0 2.2em;display:flex;gap:14px;flex-wrap:wrap}
+.meta .tag{background:#f2f4f8;color:#3a4a63;padding:2px 8px;border-radius:4px}
+.decl{color:var(--muted);font-size:.86em;border-top:1px solid var(--line);
+ margin-top:3em;padding-top:1.2em;line-height:1.7}
+.nav{padding:14px 0 0;border-top:1px solid var(--line);margin-top:3em;font-size:.9em}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:14px 0;border-bottom:1px solid var(--line)}
+.list .d{color:var(--muted);font-size:.84em;margin-left:10px}
+.list .p{font-size:.76em;background:#f2f4f8;color:#3a4a63;padding:1px 7px;border-radius:4px;margin-right:8px}
+h1.site{font-size:1.35em;margin-bottom:.2em}
+.sub{color:var(--muted);font-size:.9em;margin:0 0 2.6em}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"算力乘数到底有多可信？学界怎么量算法进步","datePublished":"2026-12-20","inLanguage":"zh-CN","mainEntityOfPage":"https://ger381638.github.io/hermes-pages/baijiahao/2026-12-20-%E7%AE%97%E5%8A%9B%E4%B9%98%E6%95%B0%E5%88%B0%E5%BA%95%E6%9C%89%E5%A4%9A%E5%8F%AF%E4%BF%A1.html","publisher":{"@type":"Organization","name":"Hz华正"}}</script>
+</head>
+<body><div class="wrap">
+<h1>算力乘数到底有多可信？学界怎么量算法进步</h1>
+<p class="meta"><span class="tag">百家号</span><span>2026-12-20</span></p>
+<p>12 月 18 日，Anthropic 在关于封锁预训练研究的说明里，给出两个关于“算法进步有多快”的判断：一个中等规模的算力乘数，可能把训练芯片数量减半；三个叠加，算力需求降到 1/8。另一句：过去人类研究者要花一年多才能找到的乘数，前沿模型现在可能几小时就能找到。</p>
+<p>这是整篇说明的支点。如果算法进步没那么快，封锁的紧迫性就得打折；如果 AI 真能几小时找到一个乘数，那又是另一回事。公司说明之外，学界有一套量算法进步的尺子。把这把尺子对一遍，哪些说法站得住、哪些还只是公司的判断，会清楚。</p>
+<h2>学界怎么量：把算法进步折算成算力</h2>
+<p>2024 年 3 月，Ho 等人在 arXiv 发表《Algorithmic progress in language models》，用 2012 至 2023 年间 200 多份语言模型评测估算算法进步。结论是：要达到同样的性能，所需算力大约每 8 个月减半，95% 置信区间约 5 到 14 个月，比摩尔定律下的硬件进步快。论文正文给出的中位减半时间是 8.4 个月。</p>
+<p>论文还做了一个外推：按这个速度从 2014 年算到 2023 年，算法进步相当于多用了约 22,000 倍的算力。但作者提醒，在自己的数据里并没有直接观察到 22,000 倍甚至 10,000 倍的增益，这个数只是按模型外推出来的，要谨慎看待。</p>
+<p>按 8.4 个月的中位值粗算，三次各减半的叠加大约对应 25 个月，也就是两年多的平均算法进步。Anthropic 说的“三个各减半的乘数叠加等于 1/8”，放到学界这把尺子上，大致是两年多的量。</p>
+<h2>同一算法，换个算力规模就不是一个数</h2>
+<p>2025 年 11 月，MIT FutureTech 与 CSAIL 的 Gundlach 等人在 arXiv 发布论文《On the Origin of Algorithmic Progress in AI: Evidence from Language Model Pre-Training》。他们做了一件更细的事：把 2012 至 2023 年间几项关键创新逐一拆开，在小算力规模上做消融实验，只能解释不到 10 倍的效率增益；再把文献里其他创新加进来，仍然不到 10 倍，低算力区间的总增益不到 100 倍。可 Ho 等人给出的整体估计是 22,000 倍。</p>
+<p>缺口怎么来？他们做了 LSTM 与 Transformer 的缩放实验，发现两者在算力最优的缩放律上指数不同，也就是说，算法的效率增益和训练所用的算力规模绑在一起。论文的结论是：同一项算法创新，在小模型上量到的增益可能远小于大模型；“算力效率”的度量，非常依赖你选在哪个参考点上量。</p>
+<p>这不是在说 Anthropic 算错，而是提醒：把“一个乘数减半”当成放之四海而皆准的常数并不合适。它是一个定义式的例子；真实世界里，衡量一个乘数要先问是在多大的模型、多大的算力上量出来的。</p>
+<h2>AI 找算法，公开案例做到了多大</h2>
+<p>AI 能不能自己找出算法改进？能，公开例子不少。Google DeepMind 2025 年 5 月 14 日在官方博客介绍 AlphaEvolve：它在 4×4 复数矩阵乘法上找到 48 次标量乘法的算法，而 Strassen 1969 年的递归方案需要 49 次，这是 56 年来该设定下对 Strassen 的首次改进。它还在 14 个矩阵乘法目标上改进了此前公开的结果。</p>
+<p>工程上的收益也有具体数字：用 AlphaEvolve 找到的启发式调度，在 Google 全球数据中心平均回收 0.7% 的算力资源；它优化的一处 Gemini 内核快了 23%，对应训练时间减少 1%。在 50 多个数学开放问题上，它约 75% 复现了此前公开的水平，20% 改进了此前结果。</p>
+<p>这些例子说明，AI 找算法不是空话。但它们的量级是“少一次乘法”“快 23%”“回收 0.7%”，和一个能把训练芯片数量减半的乘数不是同一件事。Anthropic 说人类要花一年多才能找到的乘数，前沿模型现在可能几小时就能找到，这是一次外推；它没有公开具体是哪个乘数、怎么验证、用时怎么记。公开检索所及，也未见这样一份带时间戳的记录。</p>
+<h2>哪些站得住，哪些还要等</h2>
+<p>站得住的部分：语言模型的算法进步确实快，算力需求大约每 8 个月减半；算力乘数会叠加，这是定义上的乘积关系；AI 已经能在有自动验证器的题目上发现新算法，AlphaEvolve 的公开结果可查。</p>
+<p>还只能算公司判断的：AI 找一个乘数的速度从一年多缩短到几小时；中等规模乘数可以减半芯片需求；以及封锁能拦住多少。Anthropic 自己承认封锁“不会完全准确”，这篇说明也没有给出可复核的评测数据。</p>
+<p>这些公开材料能支撑 Anthropic 的方向判断，还撑不起它的具体数字。要让人相信几小时就能找到一个乘数，得公开那几个案例：找的是什么、怎么验证、花了多久。</p>
+<h2>三条要点</h2>
+<ul>
+<li>学界的量法是“算力等效增益”：论文估计，语言模型达到同样性能所需算力约每 8 个月减半，95% 区间 5 到 14 个月。</li>
+<li>MIT FutureTech 2025 年的论文发现：低算力区间能解释的增益不到 100 倍，整体 22,000 倍中很多来自随规模放大的效应；乘数依赖参考点。</li>
+<li>AlphaEvolve 给出了 AI 找算法的实例（48 次乘法、23% 内核提速、0.7% 算力回收），但 AI 几小时找到一个减半乘数，尚无公开可查的记录。</li>
+</ul>
+<p>本文基于公开信息与网络资源，借助 AI 辅助整理与撰写。内容旨在传播文明与进步，观点仅代表个人分析，供读者参考。如有疏漏，欢迎指正。</p>
+<p class="decl">**创作声明**</p>
+<p class="nav"><a href="../index.html">← 全部文章</a></p>
+</div></body></html>
