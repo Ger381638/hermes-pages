@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anthropic 不让 Claude 研究 AI 了：封的是预训练，怕的是“算力乘数”</title>
+<meta name="description" content="12 月 18 日，Anthropic 在官网发布《Expanding our safeguards on AI research》，作者是联合创始人兼负责任扩展官 Sam McCandlish。核心一句话：从下一代 O">
+<link rel="canonical" href="https://ger381638.github.io/hermes-pages/baijiahao/2026-12-20-Anthropic%E5%B0%81%E9%94%81%E9%A2%84%E8%AE%AD%E7%BB%83%E7%AE%97%E5%8A%9B%E4%B9%98%E6%95%B0.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Anthropic 不让 Claude 研究 AI 了：封的是预训练，怕的是“算力乘数”">
+<meta property="og:description" content="12 月 18 日，Anthropic 在官网发布《Expanding our safeguards on AI research》，作者是联合创始人兼负责任扩展官 Sam McCandlish。核心一句话：从下一代 O">
+<meta property="og:url" content="https://ger381638.github.io/hermes-pages/baijiahao/2026-12-20-Anthropic%E5%B0%81%E9%94%81%E9%A2%84%E8%AE%AD%E7%BB%83%E7%AE%97%E5%8A%9B%E4%B9%98%E6%95%B0.html">
+<meta property="article:published_time" content="2026-12-20">
+<style>
+:root{--fg:#1a1a1a;--muted:#6b6b6b;--line:#e6e6e6;--bg:#fff;--accent:#1a5cff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font:17px/1.85 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:56px 22px 96px}
+h1{font-size:1.6em;line-height:1.4;margin:0 0 .3em;letter-spacing:-.01em}
+h2{font-size:1.22em;margin:2.2em 0 .7em;padding-bottom:.3em;border-bottom:1px solid var(--line)}
+h3{font-size:1.05em;margin:1.8em 0 .6em}
+p{margin:0 0 1.15em}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+blockquote{margin:1.4em 0;padding:.2em 0 .2em 1em;border-left:3px solid var(--line);color:var(--muted)}
+code{background:#f5f5f5;padding:.15em .35em;border-radius:3px;font-size:.9em}
+pre{background:#f7f7f7;padding:14px;border-radius:6px;overflow-x:auto}
+pre code{background:none;padding:0}
+ul,ol{padding-left:1.3em;margin:0 0 1.2em}
+li{margin:.35em 0}
+table{width:100%;border-collapse:collapse;margin:1.4em 0;font-size:.94em}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:#fafafa;font-weight:600}
+hr{border:0;border-top:1px solid var(--line);margin:2.4em 0}
+.meta{color:var(--muted);font-size:.86em;margin:0 0 2.2em;display:flex;gap:14px;flex-wrap:wrap}
+.meta .tag{background:#f2f4f8;color:#3a4a63;padding:2px 8px;border-radius:4px}
+.decl{color:var(--muted);font-size:.86em;border-top:1px solid var(--line);
+ margin-top:3em;padding-top:1.2em;line-height:1.7}
+.nav{padding:14px 0 0;border-top:1px solid var(--line);margin-top:3em;font-size:.9em}
+.list{list-style:none;padding:0;margin:0}
+.list li{padding:14px 0;border-bottom:1px solid var(--line)}
+.list .d{color:var(--muted);font-size:.84em;margin-left:10px}
+.list .p{font-size:.76em;background:#f2f4f8;color:#3a4a63;padding:1px 7px;border-radius:4px;margin-right:8px}
+h1.site{font-size:1.35em;margin-bottom:.2em}
+.sub{color:var(--muted);font-size:.9em;margin:0 0 2.6em}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Anthropic 不让 Claude 研究 AI 了：封的是预训练，怕的是“算力乘数”","datePublished":"2026-12-20","inLanguage":"zh-CN","mainEntityOfPage":"https://ger381638.github.io/hermes-pages/baijiahao/2026-12-20-Anthropic%E5%B0%81%E9%94%81%E9%A2%84%E8%AE%AD%E7%BB%83%E7%AE%97%E5%8A%9B%E4%B9%98%E6%95%B0.html","publisher":{"@type":"Organization","name":"Hz华正"}}</script>
+</head>
+<body><div class="wrap">
+<h1>Anthropic 不让 Claude 研究 AI 了：封的是预训练，怕的是“算力乘数”</h1>
+<p class="meta"><span class="tag">百家号</span><span>2026-12-20</span></p>
+<p>12 月 18 日，Anthropic 在官网发布《Expanding our safeguards on AI research》，作者是联合创始人兼负责任扩展官 Sam McCandlish。核心一句话：从下一代 Opus 模型开始，Claude 将拒绝帮助用户做 LLM 预训练研究。</p>
+<h2>封了什么，没封什么</h2>
+<p>封锁范围写得很具体：预训练数据、分词器、模型架构、优化器、规模缩放（scaling），不分模型规模。默认对全部用户生效，被拦截的请求会在应用里自动回退到较早的 Claude 模型，API 开发者可以选择加入同样的回退。Anthropic 承认封锁不会完全准确，可能误伤一些无关工作。</p>
+<p>在下一代 Opus 上，没被列进封锁名单的有：大部分强化学习（RL）与 kernel 工作；日常编程也不受影响；非 LLM 的机器学习（金融模型、推荐系统、反欺诈工具）同样不在目标之列。Anthropic 说未来模型可能把限制扩到 RL。</p>
+<h2>为什么封：算力乘数</h2>
+<p>Anthropic 把理由收到一个词上：算力乘数（compute multipliers），指让模型用更少芯片达到同样能力的算法改进。一个中等规模的乘数，可能把训练所需芯片数量减半；三个各减半的乘数叠加，算力需求变成 1/8。</p>
+<p>芯片的生产集中在少数几家工厂，扩散容易控制；乘数是想法，能通过论文、泄露、共享代码，甚至研究员跳槽传开，一旦扩散就收不回来。</p>
+<p>Anthropic 列出三条风险：危险模型扩散、进展快过人类控制（形成模型协助造模型的循环）、中国追上。文中还写道，过去人类研究者要花一年多才能找到的乘数，前沿模型现在可能几小时就能找到。</p>
+<h2>两道不同的锁</h2>
+<p>封锁只是第一道。第二道是训练改动：自今年 11 月 Claude Fable 5.2 发布起，Anthropic 已经在训练公开模型时做定向调整，降低它们在预训练方法、AI 架构和 kernel 上的提升速度。两项措施合起来的目标，是让公开模型在这类工作上不会大幅超过 Claude Opus 5.5。</p>
+<p>两种手段性质不同：封锁按请求触发，用户看得见，且能回退到旧模型；训练改动写进模型本身，限制的是它知道什么，不针对它怎样行动。以 kernel 为例，用训练改动而非封锁，可以继续支持视频游戏的 GPU 代码这类相邻工作。对风险较高的领域，Anthropic 说光靠训练改动不够，要把封锁叠加上去。McCandlish 也坦言，11 月发布 Fable 5.2 时没有细讲训练改动，这篇文章部分是为了补上说明。</p>
+<p>文中也交代了一段旧事：今年 6 月曾上线一项不告知用户的削弱式保护，后来改成可见的回退。McCandlish 写道，不声不响地触发保护是错误选择。</p>
+<h2>自家模型不受限，外加几条配套</h2>
+<p>Anthropic 明说，内部研究模型不带这些限制，理由是自家找到乘数后可以封存、测试、必要时放慢，而公开模型帮别人找到之后公司什么都做不了。文中承认“人们有理由对此提出反对”。</p>
+<p>配套动作包括：下一次重大预训练推迟至少 6 周；测试一项 14 天等待期，之后才用新前沿模型做能力研究；给外部评估者类似员工的访问权限。Anthropic 还主张立法，对前沿开发者一视同仁，设大约 60 到 90 天的等待期，并给政府封停训练或发布的权力。</p>
+<h2>写给中国读者的那几句</h2>
+<p>Anthropic 把“中国可能追上”列为三大风险之一，并在文中写道：美国实验室领先中国头部模型的时间“很少超过 6 到 12 个月”，优势建立在芯片和算法上。这是公司自己的表述，是否准确另说，但它解释了为什么算法管制在这份说明里的分量压过了芯片。</p>
+<h2>一句判断</h2>
+<p>把能力上限写进产品规则，是少见的一步；目前的证据都来自公司自己的说明，外部很难验证边界画在哪。这类措施能不能被信任，最终取决于它愿意公开多少可以对照的数据。</p>
+<h2>三条要点</h2>
+<ul>
+<li>封锁是可见的拒绝加回退；训练改动写在模型里，限制的是“知道什么”。</li>
+<li>算力乘数会叠加：三个各减半的乘数，合起来把算力需求降到 1/8。</li>
+<li>内部模型不受限，是这份说明里自己标出的不对称。</li>
+</ul>
+<p>本文基于公开信息与网络资源，借助 AI 辅助整理与撰写。内容旨在传播文明与进步，观点仅代表个人分析，供读者参考。如有疏漏，欢迎指正。</p>
+<p class="decl">**创作声明**</p>
+<p class="nav"><a href="../index.html">← 全部文章</a></p>
+</div></body></html>
